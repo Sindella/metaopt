@@ -1,0 +1,14 @@
+build/
+bin/
+lib/
+out/
+
+.vs/
+*.sln
+*.vcxproj*
+*.filters
+*.user
+*.slnx
+
+.DS_Store
+Thumbs.db
