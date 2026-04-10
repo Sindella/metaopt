@@ -1,4 +1,4 @@
-# metaopt
+# Cuvolver
 
 A header-only C++20 meta-heuristic optimization library with OpenMP and CUDA backends.
 
